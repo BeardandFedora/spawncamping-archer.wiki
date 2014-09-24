@@ -20,6 +20,7 @@
 * Roots - https://github.com/roots/roots
 * BedRock - https://github.com/roots/bedrock
 * Kirki - https://github.com/wpmu/kirki
+* Redux - https://github.com/ReduxFramework/redux-framework
 * Visual Composer - http://vc.wpbakery.com
 * Bootstrap - http://getbootstrap.com
 * Wordpress Customizer - http://en.support.wordpress.com/customizer/
