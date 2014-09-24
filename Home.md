@@ -17,6 +17,7 @@
 
 ## LeanStack is built on:
 
+* Roots - https://github.com/roots/roots
 * BedRock - https://github.com/roots/bedrock
 * Kirki - https://github.com/wpmu/kirki
 * Visual Composer - http://vc.wpbakery.com
