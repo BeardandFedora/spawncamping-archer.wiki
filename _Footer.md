@@ -1,0 +1,1 @@
+[Copyright © 2014 | Lean Labs](http://lean-labs.com)
