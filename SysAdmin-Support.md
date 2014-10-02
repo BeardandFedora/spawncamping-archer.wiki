@@ -1,4 +1,4 @@
-# Simple Linux Shell Script To Export WordPress MySQL Database
+### Simple Linux Shell Script To Export WordPress MySQL Database
 This simple shell script will ask for the password of the MySQL user that has access to the particular WordPress MySQL database to be exported and dump it into the the directory specified. Text wrapped in [] requires you to provide your environment's details.
 
 `#!/bin/sh`
