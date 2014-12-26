@@ -1,1 +1,1 @@
-Copyleft © 2014 | Lean Labs
+Copyleft © 2014 | Beard & Fedora
